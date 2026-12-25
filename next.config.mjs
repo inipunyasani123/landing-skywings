@@ -19,6 +19,8 @@ const nextConfig = {
       { source: "/about", destination: "/tentang", permanent: true },
       { source: "/services", destination: "/layanan", permanent: true },
       { source: "/contact", destination: "/kontak", permanent: true },
+      // Foto ini sudah diganti, tetapi Google masih mencari berkas lamanya: arahkan ke foto penggantinya.
+      { source: "/images/rute/ruang-tunggu.webp", destination: "/images/armada/armada-sampul.webp", permanent: true },
     ];
   },
 };
